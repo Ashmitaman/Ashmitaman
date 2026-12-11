@@ -41,18 +41,6 @@
 
 </div>
 
----
-
-### About Me
-
-* 🔭 **I’m currently working on:** **Kisan Mandi AI** (smart mandi slot booking, net-profit market comparison, and cold-storage freshness guidance built with Python FastAPI, HTML/CSS/JS, Vercel, and Capacitor) and **MetroCheck AI** (Legal Metrology packaging & MRP label compliance auditor with a FastAPI backend, web studio, and Gemini Vision Chrome extension).
-* 👯 **I’m looking to collaborate on:** Full-stack web apps, applied AI & vision systems, and hackathon prototypes—including teaming up with **Mansi Kanwar** under **Team ID T15** and building toward upcoming hackathons in **February 2027**.
-* 🤝 **I’m looking for help with:** Scaling production deployments, mobile wrapping workflows with **Capacitor**, and polishing system architecture for competitive hackathons.
-* 🌱 **I’m currently learning:** **Data Structures & Algorithms** in Python 3 on LeetCode and HackerRank, modern frontend engineering with **TypeScript, React, and Tailwind CSS**, and end-to-end backend/AI workflows as a first-year B.Tech CSE student at **K.R. Mangalam University**.
-* 💬 **Ask me about:** Building fast **FastAPI** backends, OCR and **Gemini Vision** pipelines, hackathon prototyping (like taking **6th place at AARAMBHATHON 2.0** with **ClaimReady AI**), or café/QR automation workflows.
-* ⚡ **Fun fact:** I built an interactive sunset-and-rain opening-curtain webpage for my close friend **Aadya**, and I am mapping out a multi-year engineering roadmap from first year toward a Google SWE placement.
-
----
 
 ### Connect
 * **GitHub:** [github.com/Ashmitaman](https://github.com/Ashmitaman)
