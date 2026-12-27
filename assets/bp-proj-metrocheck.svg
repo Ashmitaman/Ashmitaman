@@ -7,41 +7,41 @@
       <stop offset="100%" stop-color="#0a0d12" />
     </linearGradient>
     <linearGradient id="borderFlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e5a454" />
-      <stop offset="35%" stop-color="#5cc4b5" />
-      <stop offset="68%" stop-color="#5cc4b5" />
-      <stop offset="100%" stop-color="#e5a454" />
+      <stop offset="0%" stop-color="#f4845f" />
+      <stop offset="35%" stop-color="#7dd3fc" />
+      <stop offset="68%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#f4845f" />
     </linearGradient>
     <linearGradient id="titleFlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7ad4c6" />
+      <stop offset="0%" stop-color="#bae6fd" />
       <stop offset="48%" stop-color="#ffffff" />
-      <stop offset="100%" stop-color="#f0b668" />
+      <stop offset="100%" stop-color="#f7a082" />
     </linearGradient>
     <linearGradient id="vortexA" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f0b668" />
-      <stop offset="50%" stop-color="#5cc4b5" />
-      <stop offset="100%" stop-color="#5cc4b5" />
+      <stop offset="0%" stop-color="#f7a082" />
+      <stop offset="50%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#7dd3fc" />
     </linearGradient>
     <linearGradient id="vortexB" x1="100%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#5cc4b5" />
-      <stop offset="50%" stop-color="#e5a454" />
-      <stop offset="100%" stop-color="#e5a454" />
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#f4845f" />
+      <stop offset="100%" stop-color="#f4845f" />
     </linearGradient>
     <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#e5a454" stop-opacity="0" />
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5cc4b5" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#5cc4b5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#e5a454" stop-opacity="0" />
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5cc4b5" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#5cc4b5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
     </radialGradient>
     <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3.0" result="blur" />
@@ -101,20 +101,20 @@
   </g>
   <rect x="2" y="2" width="364" height="218" rx="16" fill="url(#dotGrid)" />
   <rect x="2" y="2" width="364" height="218" rx="16" fill="none" stroke="#252c36" stroke-width="1.15" />
-  <line x1="22" y1="2.8" x2="128" y2="2.8" stroke="#5cc4b5" stroke-width="3.0" stroke-linecap="round" filter="url(#softGlow)" />
+  <line x1="22" y1="2.8" x2="128" y2="2.8" stroke="#7dd3fc" stroke-width="3.0" stroke-linecap="round" filter="url(#softGlow)" />
 
   <g transform="translate(22, 22)">
-    <rect width="42" height="42" rx="11" fill="#151a22" fill-opacity="0.88" stroke="#5cc4b5" stroke-opacity="0.34" stroke-width="1.2" />
-    <path d="M 21 10 V 31 M 15 31 H 27 M 11 15 H 31" fill="none" stroke="#5cc4b5" stroke-width="2" stroke-linecap="round"/><path d="M 11 15 L 7 24 H 15 Z M 31 15 L 27 24 H 35 Z" fill="none" stroke="#e5a454" stroke-width="1.0" stroke-linejoin="round"/>
+    <rect width="42" height="42" rx="11" fill="#151a22" fill-opacity="0.88" stroke="#7dd3fc" stroke-opacity="0.34" stroke-width="1.2" />
+    <path d="M 21 10 V 31 M 15 31 H 27 M 11 15 H 31" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round"/><path d="M 11 15 L 7 24 H 15 Z M 31 15 L 27 24 H 35 Z" fill="none" stroke="#f4845f" stroke-width="1.0" stroke-linejoin="round"/>
   </g>
-  <text x="76" y="40" fill="#5cc4b5" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">03 · VISION AI</text>
+  <text x="76" y="40" fill="#7dd3fc" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">03 · VISION AI</text>
   <text x="76" y="61" fill="#ffffff" font-size="20.5" font-weight="700" letter-spacing="-0.3" class="sans">MetroCheck AI</text>
-  <circle cx="342" cy="30" r="3.4" fill="#5cc4b5" class="live-dot" filter="url(#softGlow)" />
+  <circle cx="342" cy="30" r="3.4" fill="#7dd3fc" class="live-dot" filter="url(#softGlow)" />
 
   <text x="22" y="102" fill="#e6edf3" font-size="13.2" class="sans">Legal Metrology packaging &amp; MRP</text>
   <text x="22" y="122" fill="#e6edf3" font-size="13.2" class="sans">compliance auditor + Chrome ext.</text>
 
   <line x1="22" y1="158" x2="346" y2="158" stroke="#30363d" stroke-opacity="0.42" stroke-width="1" />
   <text x="22" y="187" fill="#c9d1d9" font-size="11.6" font-weight="600" class="mono">Python · JS · UI/UX</text>
-  <text x="346" y="187" text-anchor="end" fill="#5cc4b5" font-size="12.2" font-weight="700" class="mono">open ↗</text>
+  <text x="346" y="187" text-anchor="end" fill="#7dd3fc" font-size="12.2" font-weight="700" class="mono">open ↗</text>
 </svg>

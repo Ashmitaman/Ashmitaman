@@ -7,41 +7,41 @@
       <stop offset="100%" stop-color="#0a0d12" />
     </linearGradient>
     <linearGradient id="borderFlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e5a454" />
-      <stop offset="35%" stop-color="#5cc4b5" />
-      <stop offset="68%" stop-color="#5cc4b5" />
-      <stop offset="100%" stop-color="#e5a454" />
+      <stop offset="0%" stop-color="#f4845f" />
+      <stop offset="35%" stop-color="#7dd3fc" />
+      <stop offset="68%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#f4845f" />
     </linearGradient>
     <linearGradient id="titleFlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7ad4c6" />
+      <stop offset="0%" stop-color="#bae6fd" />
       <stop offset="48%" stop-color="#ffffff" />
-      <stop offset="100%" stop-color="#f0b668" />
+      <stop offset="100%" stop-color="#f7a082" />
     </linearGradient>
     <linearGradient id="vortexA" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f0b668" />
-      <stop offset="50%" stop-color="#5cc4b5" />
-      <stop offset="100%" stop-color="#5cc4b5" />
+      <stop offset="0%" stop-color="#f7a082" />
+      <stop offset="50%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#7dd3fc" />
     </linearGradient>
     <linearGradient id="vortexB" x1="100%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#5cc4b5" />
-      <stop offset="50%" stop-color="#e5a454" />
-      <stop offset="100%" stop-color="#e5a454" />
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#f4845f" />
+      <stop offset="100%" stop-color="#f4845f" />
     </linearGradient>
     <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#e5a454" stop-opacity="0" />
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5cc4b5" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#5cc4b5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#e5a454" stop-opacity="0" />
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5cc4b5" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#5cc4b5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
     </radialGradient>
     <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3.0" result="blur" />
@@ -101,12 +101,12 @@
   </g>
   <rect x="2" y="2" width="382" height="82" rx="15" fill="url(#dotGrid)" />
   <rect x="2" y="2" width="382" height="82" rx="15" fill="none" stroke="#252c36" stroke-width="1.15" />
-  <line x1="24" y1="2.8" x2="116" y2="2.8" stroke="#e5a454" stroke-width="2.8" stroke-linecap="round" filter="url(#softGlow)" />
+  <line x1="24" y1="2.8" x2="116" y2="2.8" stroke="#f4845f" stroke-width="2.8" stroke-linecap="round" filter="url(#softGlow)" />
   <g transform="translate(22, 19)">
-    <rect width="48" height="48" rx="12" fill="#151a22" fill-opacity="0.90" stroke="#e5a454" stroke-opacity="0.34" stroke-width="1.2" />
-    <rect x="13" y="13" width="22" height="22" rx="4" fill="none" stroke="#e5a454" stroke-width="2"/><line x1="19" y1="22" x2="19" y2="30" stroke="#e5a454" stroke-width="2.1" stroke-linecap="round"/><circle cx="19" cy="18" r="1.4" fill="#e5a454"/><path d="M 24 30 V 24.5 C 24 22.8 25.4 22 26.8 22 C 28.4 22 29.5 23 29.5 25 V 30" fill="none" stroke="#e5a454" stroke-width="2" stroke-linecap="round"/>
+    <rect width="48" height="48" rx="12" fill="#151a22" fill-opacity="0.90" stroke="#f4845f" stroke-opacity="0.34" stroke-width="1.2" />
+    <rect x="13" y="13" width="22" height="22" rx="4" fill="none" stroke="#f4845f" stroke-width="2"/><line x1="19" y1="22" x2="19" y2="30" stroke="#f4845f" stroke-width="2.1" stroke-linecap="round"/><circle cx="19" cy="18" r="1.4" fill="#f4845f"/><path d="M 24 30 V 24.5 C 24 22.8 25.4 22 26.8 22 C 28.4 22 29.5 23 29.5 25 V 30" fill="none" stroke="#f4845f" stroke-width="2" stroke-linecap="round"/>
   </g>
-  <text x="86" y="38" fill="#ffffff" font-size="19.5" font-weight="700" class="sans">LinkedIn<tspan fill="#e5a454" class="blink-cursor">_</tspan></text>
+  <text x="86" y="38" fill="#ffffff" font-size="19.5" font-weight="700" class="sans">LinkedIn<tspan fill="#f4845f" class="blink-cursor">_</tspan></text>
   <text x="86" y="59" fill="#e6edf3" font-size="11.6" class="mono">ashmit-aman-87a0a0312</text>
-  <text x="362" y="48" text-anchor="end" fill="#e5a454" font-size="16" font-weight="700" class="mono">↗</text>
+  <text x="362" y="48" text-anchor="end" fill="#f4845f" font-size="16" font-weight="700" class="mono">↗</text>
 </svg>

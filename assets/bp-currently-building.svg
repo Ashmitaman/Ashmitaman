@@ -6,41 +6,41 @@
       <stop offset="100%" stop-color="#0a0d12" />
     </linearGradient>
     <linearGradient id="borderFlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e5a454" />
-      <stop offset="35%" stop-color="#5cc4b5" />
-      <stop offset="68%" stop-color="#5cc4b5" />
-      <stop offset="100%" stop-color="#e5a454" />
+      <stop offset="0%" stop-color="#f4845f" />
+      <stop offset="35%" stop-color="#7dd3fc" />
+      <stop offset="68%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#f4845f" />
     </linearGradient>
     <linearGradient id="titleFlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7ad4c6" />
+      <stop offset="0%" stop-color="#bae6fd" />
       <stop offset="48%" stop-color="#ffffff" />
-      <stop offset="100%" stop-color="#f0b668" />
+      <stop offset="100%" stop-color="#f7a082" />
     </linearGradient>
     <linearGradient id="vortexA" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f0b668" />
-      <stop offset="50%" stop-color="#5cc4b5" />
-      <stop offset="100%" stop-color="#5cc4b5" />
+      <stop offset="0%" stop-color="#f7a082" />
+      <stop offset="50%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#7dd3fc" />
     </linearGradient>
     <linearGradient id="vortexB" x1="100%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#5cc4b5" />
-      <stop offset="50%" stop-color="#e5a454" />
-      <stop offset="100%" stop-color="#e5a454" />
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#f4845f" />
+      <stop offset="100%" stop-color="#f4845f" />
     </linearGradient>
     <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#e5a454" stop-opacity="0" />
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5cc4b5" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#5cc4b5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#e5a454" stop-opacity="0" />
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5cc4b5" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#5cc4b5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
     </radialGradient>
     <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3.0" result="blur" />
@@ -92,22 +92,22 @@
     }
 ]]></style>
 
-  <path d="M 200 2 L 200 16 Q 200 28 218 28 L 582 28 Q 600 28 600 40 L 600 50" fill="none" stroke="#e5a454" stroke-width="1.8" stroke-opacity="0.86" filter="url(#softGlow)" />
-  <line x1="600" y1="2" x2="600" y2="50" stroke="#e5a454" stroke-width="1.8" stroke-opacity="0.86" filter="url(#softGlow)" />
-  <path d="M 1000 2 L 1000 16 Q 1000 28 982 28 L 618 28 Q 600 28 600 40 L 600 50" fill="none" stroke="#5cc4b5" stroke-width="1.8" stroke-opacity="0.86" filter="url(#softGlow)" />
+  <path d="M 200 2 L 200 16 Q 200 28 218 28 L 582 28 Q 600 28 600 40 L 600 50" fill="none" stroke="#f4845f" stroke-width="1.8" stroke-opacity="0.86" filter="url(#softGlow)" />
+  <line x1="600" y1="2" x2="600" y2="50" stroke="#f4845f" stroke-width="1.8" stroke-opacity="0.86" filter="url(#softGlow)" />
+  <path d="M 1000 2 L 1000 16 Q 1000 28 982 28 L 618 28 Q 600 28 600 40 L 600 50" fill="none" stroke="#7dd3fc" stroke-width="1.8" stroke-opacity="0.86" filter="url(#softGlow)" />
 
   <g transform="translate(420, 48)">
     <rect width="360" height="44" rx="22" fill="url(#cardBase)" stroke="url(#borderFlow)" stroke-width="1.7" filter="url(#softGlow)" />
-    <circle cx="30" cy="22" r="4.4" fill="#5cc4b5" class="live-dot" />
-    <text x="188" y="28" text-anchor="middle" fill="#f0f6fc" font-size="18.5" font-weight="700" letter-spacing="-0.2" class="sans">Currently Building<tspan fill="#e5a454" font-weight="800" class="blink-cursor">_</tspan></text>
+    <circle cx="30" cy="22" r="4.4" fill="#7dd3fc" class="live-dot" />
+    <text x="188" y="28" text-anchor="middle" fill="#f0f6fc" font-size="18.5" font-weight="700" letter-spacing="-0.2" class="sans">Currently Building<tspan fill="#f4845f" font-weight="800" class="blink-cursor">_</tspan></text>
   </g>
 
-  <line x1="600" y1="92" x2="600" y2="106" stroke="#5cc4b5" stroke-width="1.6" />
+  <line x1="600" y1="92" x2="600" y2="106" stroke="#7dd3fc" stroke-width="1.6" />
   <line x1="171" y1="106" x2="1029" y2="106" stroke="url(#borderFlow)" stroke-width="1.0" stroke-opacity="0.34" />
-  <line x1="171" y1="106" x2="171" y2="118" stroke="#e5a454" stroke-width="1.0" />
-  <line x1="457" y1="106" x2="457" y2="118" stroke="#5cc4b5" stroke-width="1.0" />
-  <line x1="743" y1="106" x2="743" y2="118" stroke="#5cc4b5" stroke-width="1.0" />
-  <line x1="1029" y1="106" x2="1029" y2="118" stroke="#e5a454" stroke-width="1.0" />
+  <line x1="171" y1="106" x2="171" y2="118" stroke="#f4845f" stroke-width="1.0" />
+  <line x1="457" y1="106" x2="457" y2="118" stroke="#7dd3fc" stroke-width="1.0" />
+  <line x1="743" y1="106" x2="743" y2="118" stroke="#7dd3fc" stroke-width="1.0" />
+  <line x1="1029" y1="106" x2="1029" y2="118" stroke="#f4845f" stroke-width="1.0" />
 
-  <g transform="translate(36, 118)"><rect width="270" height="62" rx="13" fill="url(#cardBase)" stroke="#e5a454" stroke-opacity="0.34" stroke-width="1.0" /><rect x="0" y="0" width="270" height="62" rx="13" fill="url(#dotGrid)" /><rect x="14" y="16" width="30" height="30" rx="8" fill="#151a22" stroke="#e5a454" stroke-opacity="0.75" /><text x="29" y="36" text-anchor="middle" fill="#e5a454" font-size="12" font-weight="800" class="mono">01</text><text x="58" y="36" fill="#ffffff" font-size="14.8" font-weight="600" class="sans">AI Apps, Websites</text><circle cx="252" cy="31" r="3" fill="#e5a454" class="live-dot" filter="url(#softGlow)" /></g><g transform="translate(322, 118)"><rect width="270" height="62" rx="13" fill="url(#cardBase)" stroke="#5cc4b5" stroke-opacity="0.34" stroke-width="1.0" /><rect x="0" y="0" width="270" height="62" rx="13" fill="url(#dotGrid)" /><rect x="14" y="16" width="30" height="30" rx="8" fill="#151a22" stroke="#5cc4b5" stroke-opacity="0.75" /><text x="29" y="36" text-anchor="middle" fill="#5cc4b5" font-size="12" font-weight="800" class="mono">02</text><text x="58" y="36" fill="#ffffff" font-size="14.8" font-weight="600" class="sans">Learning C++</text><circle cx="252" cy="31" r="3" fill="#5cc4b5" class="live-dot" filter="url(#softGlow)" /></g><g transform="translate(608, 118)"><rect width="270" height="62" rx="13" fill="url(#cardBase)" stroke="#5cc4b5" stroke-opacity="0.34" stroke-width="1.0" /><rect x="0" y="0" width="270" height="62" rx="13" fill="url(#dotGrid)" /><rect x="14" y="16" width="30" height="30" rx="8" fill="#151a22" stroke="#5cc4b5" stroke-opacity="0.75" /><text x="29" y="36" text-anchor="middle" fill="#5cc4b5" font-size="12" font-weight="800" class="mono">03</text><text x="58" y="36" fill="#ffffff" font-size="14.8" font-weight="600" class="sans">DSA Logic</text><circle cx="252" cy="31" r="3" fill="#5cc4b5" class="live-dot" filter="url(#softGlow)" /></g><g transform="translate(894, 118)"><rect width="270" height="62" rx="13" fill="url(#cardBase)" stroke="#e5a454" stroke-opacity="0.34" stroke-width="1.0" /><rect x="0" y="0" width="270" height="62" rx="13" fill="url(#dotGrid)" /><rect x="14" y="16" width="30" height="30" rx="8" fill="#151a22" stroke="#e5a454" stroke-opacity="0.75" /><text x="29" y="36" text-anchor="middle" fill="#e5a454" font-size="12" font-weight="800" class="mono">04</text><text x="58" y="36" fill="#ffffff" font-size="14.8" font-weight="600" class="sans">Learning AI Tools</text><circle cx="252" cy="31" r="3" fill="#e5a454" class="live-dot" filter="url(#softGlow)" /></g>
+  <g transform="translate(36, 118)"><rect width="270" height="62" rx="13" fill="url(#cardBase)" stroke="#f4845f" stroke-opacity="0.34" stroke-width="1.0" /><rect x="0" y="0" width="270" height="62" rx="13" fill="url(#dotGrid)" /><rect x="14" y="16" width="30" height="30" rx="8" fill="#151a22" stroke="#f4845f" stroke-opacity="0.75" /><text x="29" y="36" text-anchor="middle" fill="#f4845f" font-size="12" font-weight="800" class="mono">01</text><text x="58" y="36" fill="#ffffff" font-size="14.8" font-weight="600" class="sans">AI Apps, Websites</text><circle cx="252" cy="31" r="3" fill="#f4845f" class="live-dot" filter="url(#softGlow)" /></g><g transform="translate(322, 118)"><rect width="270" height="62" rx="13" fill="url(#cardBase)" stroke="#7dd3fc" stroke-opacity="0.34" stroke-width="1.0" /><rect x="0" y="0" width="270" height="62" rx="13" fill="url(#dotGrid)" /><rect x="14" y="16" width="30" height="30" rx="8" fill="#151a22" stroke="#7dd3fc" stroke-opacity="0.75" /><text x="29" y="36" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="800" class="mono">02</text><text x="58" y="36" fill="#ffffff" font-size="14.8" font-weight="600" class="sans">Learning C++</text><circle cx="252" cy="31" r="3" fill="#7dd3fc" class="live-dot" filter="url(#softGlow)" /></g><g transform="translate(608, 118)"><rect width="270" height="62" rx="13" fill="url(#cardBase)" stroke="#7dd3fc" stroke-opacity="0.34" stroke-width="1.0" /><rect x="0" y="0" width="270" height="62" rx="13" fill="url(#dotGrid)" /><rect x="14" y="16" width="30" height="30" rx="8" fill="#151a22" stroke="#7dd3fc" stroke-opacity="0.75" /><text x="29" y="36" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="800" class="mono">03</text><text x="58" y="36" fill="#ffffff" font-size="14.8" font-weight="600" class="sans">DSA Logic</text><circle cx="252" cy="31" r="3" fill="#7dd3fc" class="live-dot" filter="url(#softGlow)" /></g><g transform="translate(894, 118)"><rect width="270" height="62" rx="13" fill="url(#cardBase)" stroke="#f4845f" stroke-opacity="0.34" stroke-width="1.0" /><rect x="0" y="0" width="270" height="62" rx="13" fill="url(#dotGrid)" /><rect x="14" y="16" width="30" height="30" rx="8" fill="#151a22" stroke="#f4845f" stroke-opacity="0.75" /><text x="29" y="36" text-anchor="middle" fill="#f4845f" font-size="12" font-weight="800" class="mono">04</text><text x="58" y="36" fill="#ffffff" font-size="14.8" font-weight="600" class="sans">Learning AI Tools</text><circle cx="252" cy="31" r="3" fill="#f4845f" class="live-dot" filter="url(#softGlow)" /></g>
 </svg>

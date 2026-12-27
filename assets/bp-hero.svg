@@ -7,41 +7,41 @@
       <stop offset="100%" stop-color="#0a0d12" />
     </linearGradient>
     <linearGradient id="borderFlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e5a454" />
-      <stop offset="35%" stop-color="#5cc4b5" />
-      <stop offset="68%" stop-color="#5cc4b5" />
-      <stop offset="100%" stop-color="#e5a454" />
+      <stop offset="0%" stop-color="#f4845f" />
+      <stop offset="35%" stop-color="#7dd3fc" />
+      <stop offset="68%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#f4845f" />
     </linearGradient>
     <linearGradient id="titleFlow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7ad4c6" />
+      <stop offset="0%" stop-color="#bae6fd" />
       <stop offset="48%" stop-color="#ffffff" />
-      <stop offset="100%" stop-color="#f0b668" />
+      <stop offset="100%" stop-color="#f7a082" />
     </linearGradient>
     <linearGradient id="vortexA" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f0b668" />
-      <stop offset="50%" stop-color="#5cc4b5" />
-      <stop offset="100%" stop-color="#5cc4b5" />
+      <stop offset="0%" stop-color="#f7a082" />
+      <stop offset="50%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#7dd3fc" />
     </linearGradient>
     <linearGradient id="vortexB" x1="100%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#5cc4b5" />
-      <stop offset="50%" stop-color="#e5a454" />
-      <stop offset="100%" stop-color="#e5a454" />
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#f4845f" />
+      <stop offset="100%" stop-color="#f4845f" />
     </linearGradient>
     <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#e5a454" stop-opacity="0" />
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5cc4b5" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#5cc4b5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#e5a454" stop-opacity="0" />
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#5cc4b5" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#5cc4b5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
     </radialGradient>
     <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3.0" result="blur" />
@@ -119,22 +119,22 @@
 
   <rect x="2" y="2" width="1196" height="271" rx="18" fill="none" stroke="#252c36" stroke-width="1.15" />
   <line x1="26" y1="2.8" x2="210" y2="2.8" stroke="url(#borderFlow)" stroke-width="3.2" stroke-linecap="round" filter="url(#softGlow)" />
-  <path d="M 22 46 L 22 22 L 46 22" fill="none" stroke="#e5a454" stroke-width="2.2" stroke-linecap="round" filter="url(#softGlow)" />
-  <path d="M 1154 22 L 1178 22 L 1178 46" fill="none" stroke="#e5a454" stroke-width="2.2" stroke-linecap="round" filter="url(#softGlow)" />
+  <path d="M 22 46 L 22 22 L 46 22" fill="none" stroke="#f4845f" stroke-width="2.2" stroke-linecap="round" filter="url(#softGlow)" />
+  <path d="M 1154 22 L 1178 22 L 1178 46" fill="none" stroke="#f4845f" stroke-width="2.2" stroke-linecap="round" filter="url(#softGlow)" />
 
-  <text x="58" y="122" fill="#f0f6fc" font-size="52" font-weight="700" letter-spacing="-1.2" class="sans">heyy, ashmit here<tspan fill="#e5a454" font-weight="800" class="blink-cursor">_</tspan></text>
+  <text x="58" y="122" fill="#f0f6fc" font-size="52" font-weight="700" letter-spacing="-1.2" class="sans">heyy, ashmit here<tspan fill="#f4845f" font-weight="800" class="blink-cursor">_</tspan></text>
   <line x1="58" y1="140" x2="540" y2="140" stroke="url(#borderFlow)" stroke-width="1.2" stroke-dasharray="6 7" stroke-opacity="0.62" />
 
   <g transform="translate(58, 166)">
-    <rect width="154" height="38" rx="19" fill="#151a22" fill-opacity="0.86" stroke="#e5a454" stroke-width="1.35" stroke-opacity="0.38" filter="url(#softGlow)" />
+    <rect width="154" height="38" rx="19" fill="#151a22" fill-opacity="0.86" stroke="#f4845f" stroke-width="1.35" stroke-opacity="0.38" filter="url(#softGlow)" />
     <text x="77" y="24" text-anchor="middle" fill="#e6edf3" font-size="13.5" font-weight="700" letter-spacing="0.4" class="mono">CSE @ KRMU</text>
   </g>
   <g transform="translate(228, 166)">
-    <rect width="206" height="38" rx="19" fill="#151a22" fill-opacity="0.86" stroke="#5cc4b5" stroke-width="1.35" stroke-opacity="0.38" filter="url(#softGlow)" />
+    <rect width="206" height="38" rx="19" fill="#151a22" fill-opacity="0.86" stroke="#7dd3fc" stroke-width="1.35" stroke-opacity="0.38" filter="url(#softGlow)" />
     <text x="103" y="24" text-anchor="middle" fill="#e6edf3" font-size="13.5" font-weight="700" letter-spacing="0.4" class="mono">JAVA COMPETITIVE</text>
   </g>
   <g transform="translate(450, 166)">
-    <rect width="144" height="38" rx="19" fill="#151a22" fill-opacity="0.86" stroke="#e5a454" stroke-width="1.35" stroke-opacity="0.38" filter="url(#softGlow)" />
+    <rect width="144" height="38" rx="19" fill="#151a22" fill-opacity="0.86" stroke="#f4845f" stroke-width="1.35" stroke-opacity="0.38" filter="url(#softGlow)" />
     <text x="72" y="24" text-anchor="middle" fill="#e6edf3" font-size="13.5" font-weight="700" letter-spacing="0.4" class="mono">Soft. Engg.</text>
   </g>
 </svg>
