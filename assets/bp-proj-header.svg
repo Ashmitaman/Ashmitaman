@@ -102,6 +102,6 @@
   <rect x="2" y="2" width="746" height="52" rx="14" fill="url(#dotGrid)" />
   <rect x="2" y="2" width="746" height="52" rx="14" fill="none" stroke="#252c36" stroke-width="1.15" />
   <line x1="24" y1="2.8" x2="150" y2="2.8" stroke="url(#borderFlow)" stroke-width="2.8" stroke-linecap="round" filter="url(#softGlow)" />
-  <text x="26" y="36" fill="#f0f6fc" font-size="22" font-weight="700" letter-spacing="0.4" class="sans">PROJECTS<tspan fill="#e5a454" font-weight="800" class="blink-cursor">_</tspan></text>
+  <text x="26" y="36" fill="#f0f6fc" font-size="22" font-weight="700" letter-spacing="0.4" class="sans">Projects<tspan fill="#e5a454" font-weight="800" class="blink-cursor">_</tspan></text>
   <text x="724" y="32" text-anchor="end" fill="#e6edf3" font-size="10.8" letter-spacing="1.3" font-weight="600" class="mono">CLICK ANY CARD TO OPEN REPO</text>
 </svg>
