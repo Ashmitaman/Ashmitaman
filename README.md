@@ -1,3 +1,4 @@
+<img width="265" height="150" alt="itachi_reveal" src="https://github.com/user-attachments/assets/9ab263f6-006a-48c1-b482-a3176ced1941" />
  <div align="center">
   <img src="./assets/itachi-reveal.svg" alt="Ashmit Aman — Animated Itachi Sharingan Profile" width="100%" />
 </div>
