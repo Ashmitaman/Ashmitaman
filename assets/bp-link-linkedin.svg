@@ -16,13 +16,13 @@
     <stop offset="100%" stop-color="#00f0ff" />
   </linearGradient>
   <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
-    <stop offset="0%" stop-color="#091830" />
-    <stop offset="100%" stop-color="#040b18" />
+    <stop offset="0%" stop-color="#113b82" />
+    <stop offset="100%" stop-color="#0a2052" />
   </linearGradient>
   <linearGradient id="cardEdge" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.70" />
-    <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.28" />
-    <stop offset="100%" stop-color="#818cf8" stop-opacity="0.52" />
+    <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.90" />
+    <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.78" />
+    <stop offset="100%" stop-color="#818cf8" stop-opacity="0.78" />
   </linearGradient>
   <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
     <feGaussianBlur stdDeviation="3.0" result="blur" />
@@ -33,7 +33,7 @@
     <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
   </filter>
   <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-    <circle cx="1.5" cy="1.5" r="0.9" fill="#38bdf8" fill-opacity="0.11" />
+    <circle cx="1.5" cy="1.5" r="0.9" fill="#38bdf8" fill-opacity="0.22" />
   </pattern>
 </defs>
   <style><![CDATA[
@@ -43,7 +43,7 @@
   <rect x="2" y="2" width="382" height="82" rx="15" fill="url(#cardBg)" stroke="url(#cardEdge)" stroke-width="1.35" />
   <line x1="26" y1="2.5" x2="112" y2="2.5" stroke="#00f0ff" stroke-width="2.4" filter="url(#softGlow)" />
   <g transform="translate(22, 19)">
-    <rect width="48" height="48" rx="12" fill="#071e3d" stroke="#00f0ff" stroke-opacity="0.58" stroke-width="1.2" />
+    <rect width="48" height="48" rx="12" fill="#103d8a" stroke="#00f0ff" stroke-opacity="0.58" stroke-width="1.2" />
     <rect x="13" y="13" width="22" height="22" rx="4" fill="none" stroke="#00f0ff" stroke-width="2"/><line x1="19" y1="22" x2="19" y2="30" stroke="#00f0ff" stroke-width="2.1" stroke-linecap="round"/><circle cx="19" cy="18" r="1.4" fill="#00f0ff"/><path d="M 24 30 V 24.5 C 24 22.8 25.4 22 26.8 22 C 28.4 22 29.5 23 29.5 25 V 30" fill="none" stroke="#00f0ff" stroke-width="2" stroke-linecap="round"/>
   </g>
   <text x="86" y="38" fill="#ffffff" font-size="20" font-weight="800" class="sans">LinkedIn</text>
