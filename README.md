@@ -1,16 +1,14 @@
-<img width="1200" height="680" alt="itachi_reveal (1)" src="https://github.com/user-attachments/assets/43835afa-c2ac-4832-bf4f-5643845140c0" />
-<img width="265" height="150" alt="itachi_reveal" src="https://github.com/user-attachments/assets/9ab263f6-006a-48c1-b482-a3176ced1941" />
  <div align="center">
-  <img src="./assets/itachi-reveal.svg" alt="Ashmit Aman — Animated Itachi Sharingan Profile" width="100%" />
+  <img src="./assets/neon-vortex-profile.svg" alt="Ashmit Aman — Blue Neon Vortex Profile" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
   <a href="https://www.linkedin.com/in/ashmit-aman-87a0a0312/">
-    <img src="https://img.shields.io/badge/LinkedIn-1e060b?style=for-the-badge&logo=linkedin&logoColor=ff1e3c" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-06142a?style=for-the-badge&logo=linkedin&logoColor=00f0ff" alt="LinkedIn" />
   </a>
   <a href="https://github.com/Ashmitaman">
-    <img src="https://img.shields.io/badge/GitHub-1e060b?style=for-the-badge&logo=github&logoColor=ff1e3c" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-06142a?style=for-the-badge&logo=github&logoColor=00f0ff" alt="GitHub" />
   </a>
-</div>
+</div><img width="1200" height="740" alt="neon_vortex_profile" src="https://github.com/user-attachments/assets/d57964f7-2efc-4483-a400-e8d1831f86a6" />
