@@ -1,50 +1,108 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 222" width="368" height="222" role="img" aria-label="Many more projects to be added">
   <defs>
-  <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="#00f0ff" />
-    <stop offset="50%" stop-color="#38bdf8" />
-    <stop offset="100%" stop-color="#6366f1" />
-  </linearGradient>
-  <linearGradient id="neonDiag" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#00ffff" />
-    <stop offset="50%" stop-color="#38bdf8" />
-    <stop offset="100%" stop-color="#6366f1" />
-  </linearGradient>
-  <linearGradient id="vortexB" x1="100%" y1="0%" x2="0%" y2="100%">
-    <stop offset="0%" stop-color="#2563eb" />
-    <stop offset="50%" stop-color="#8b5cf6" />
-    <stop offset="100%" stop-color="#00f0ff" />
-  </linearGradient>
-  <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
-    <stop offset="0%" stop-color="#113b82" />
-    <stop offset="100%" stop-color="#0a2052" />
-  </linearGradient>
-  <linearGradient id="cardEdge" x1="0%" y1="0%" x2="100%" y2="100%">
-    <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.90" />
-    <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.78" />
-    <stop offset="100%" stop-color="#818cf8" stop-opacity="0.78" />
-  </linearGradient>
-  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
-    <feGaussianBlur stdDeviation="3.0" result="blur" />
-    <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-  </filter>
-  <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
-    <feGaussianBlur stdDeviation="1.8" result="blur" />
-    <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-  </filter>
-  <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-    <circle cx="1.5" cy="1.5" r="0.9" fill="#38bdf8" fill-opacity="0.22" />
-  </pattern>
-</defs>
+    
+    <linearGradient id="cardBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10141a" />
+      <stop offset="48%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#0a0d12" />
+    </linearGradient>
+    <linearGradient id="borderFlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5a454" />
+      <stop offset="35%" stop-color="#5cc4b5" />
+      <stop offset="68%" stop-color="#5cc4b5" />
+      <stop offset="100%" stop-color="#e5a454" />
+    </linearGradient>
+    <linearGradient id="titleFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7ad4c6" />
+      <stop offset="48%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f0b668" />
+    </linearGradient>
+    <linearGradient id="vortexA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0b668" />
+      <stop offset="50%" stop-color="#5cc4b5" />
+      <stop offset="100%" stop-color="#5cc4b5" />
+    </linearGradient>
+    <linearGradient id="vortexB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5cc4b5" />
+      <stop offset="50%" stop-color="#e5a454" />
+      <stop offset="100%" stop-color="#e5a454" />
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#e5a454" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5cc4b5" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#5cc4b5" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e5a454" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#e5a454" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5cc4b5" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#5cc4b5" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.0" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <filter id="softGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="1.9" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <filter id="auroraBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" />
+    </filter>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#484f58" fill-opacity="0.14" />
+    </pattern>
+
+    <clipPath id="clip"><rect x="2" y="2" width="364" height="218" rx="16" /></clipPath>
+  </defs>
   <style><![CDATA[
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-    .pulse { animation: blink 2.6s ease-in-out infinite; }
-    @keyframes blink { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
-  ]]></style>
-  <rect x="2" y="2" width="364" height="218" rx="16" fill="#0c2863" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="7 6" />
-  <circle cx="184" cy="84" r="24" fill="#0e3a85" stroke="#00f0ff" stroke-opacity="0.48" stroke-width="1.4" class="pulse" />
-  <path d="M 184 74 V 94 M 174 84 H 194" stroke="#00f0ff" stroke-width="2.4" stroke-linecap="round" filter="url(#softGlow)" />
-  <text x="184" y="142" text-anchor="middle" fill="#e0f2fe" font-size="17" font-weight="700" class="sans">many more to be added</text>
-  <text x="184" y="166" text-anchor="middle" fill="#93c5fd" font-size="12" class="mono">NEXT BUILD LOADING...</text>
+    .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: "Inter", "SF Pro Display", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .orb-1 { animation: breathe1 7.8s ease-in-out infinite; }
+    .orb-2 { animation: breathe2 9.0s ease-in-out infinite; }
+    .orb-3 { animation: breathe3 8.4s ease-in-out infinite; }
+    .border-pulse { animation: borderGlow 4.5s ease-in-out infinite; }
+    .blink-cursor { animation: cursorBlink 1s steps(1, end) infinite; }
+    .live-dot { animation: liveBlink 1.9s ease-in-out infinite; }
+    @keyframes breathe1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.72; }
+      50% { transform: translate(22px, 18px) scale(1.18); opacity: 1; }
+    }
+    @keyframes breathe2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.68; }
+      50% { transform: translate(-20px, -16px) scale(1.16); opacity: 0.96; }
+    }
+    @keyframes breathe3 {
+      0%, 100% { transform: translate(0px, 0px) scale(0.95); opacity: 0.56; }
+      50% { transform: translate(16px, -14px) scale(1.15); opacity: 0.90; }
+    }
+    @keyframes borderGlow {
+      0%, 100% { stroke-opacity: 0.78; }
+      50% { stroke-opacity: 1; }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes liveBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.30; }
+    }
+]]></style>
+  <rect x="2" y="2" width="364" height="218" rx="16" fill="url(#cardBase)" />
+  <g clip-path="url(#clip)" filter="url(#auroraBlur)">
+    <g transform="translate(184, 111)"><circle class="orb-3" r="115" fill="url(#orbPink)" /></g>
+    <g transform="translate(90, 50)"><circle class="orb-1" r="85" fill="url(#orbCyan)" /></g>
+  </g>
+  <rect x="2" y="2" width="364" height="218" rx="16" fill="url(#dotGrid)" />
+  <rect x="2" y="2" width="364" height="218" rx="16" fill="none" stroke="url(#borderFlow)" stroke-width="1.0" stroke-dasharray="7 6" class="border-pulse" />
+  <circle cx="184" cy="84" r="24" fill="#151a22" fill-opacity="0.88" stroke="#e5a454" stroke-opacity="0.34" stroke-width="1.0" class="live-dot" />
+  <path d="M 184 74 V 94 M 174 84 H 194" stroke="#e5a454" stroke-width="2.4" stroke-linecap="round" filter="url(#softGlow)" />
+  <text x="184" y="142" text-anchor="middle" fill="#ffffff" font-size="16.5" font-weight="700" class="sans">many more to be added<tspan fill="#e5a454" class="blink-cursor">_</tspan></text>
+  <text x="184" y="166" text-anchor="middle" fill="#c9d1d9" font-size="11.2" letter-spacing="1.4" class="mono">NEXT BUILD LOADING</text>
 </svg>
