@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 86" width="386" height="86" role="img" aria-label="GitHub">
+  <defs>
+    
+    <linearGradient id="cardBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10141a" />
+      <stop offset="48%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#0a0d12" />
+    </linearGradient>
+    <linearGradient id="borderFlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4845f" />
+      <stop offset="35%" stop-color="#7dd3fc" />
+      <stop offset="68%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#f4845f" />
+    </linearGradient>
+    <linearGradient id="titleFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="48%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f7a082" />
+    </linearGradient>
+    <linearGradient id="vortexA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7a082" />
+      <stop offset="50%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#7dd3fc" />
+    </linearGradient>
+    <linearGradient id="vortexB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#f4845f" />
+      <stop offset="100%" stop-color="#f4845f" />
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.0" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <filter id="softGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="1.9" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <filter id="auroraBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" />
+    </filter>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#484f58" fill-opacity="0.14" />
+    </pattern>
+
+    <clipPath id="clip"><rect x="2" y="2" width="382" height="82" rx="15" /></clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: "Inter", "SF Pro Display", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .orb-1 { animation: breathe1 7.8s ease-in-out infinite; }
+    .orb-2 { animation: breathe2 9.0s ease-in-out infinite; }
+    .orb-3 { animation: breathe3 8.4s ease-in-out infinite; }
+    .border-pulse { animation: borderGlow 4.5s ease-in-out infinite; }
+    .blink-cursor { animation: cursorBlink 1s steps(1, end) infinite; }
+    .live-dot { animation: liveBlink 1.9s ease-in-out infinite; }
+    @keyframes breathe1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.72; }
+      50% { transform: translate(22px, 18px) scale(1.18); opacity: 1; }
+    }
+    @keyframes breathe2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.68; }
+      50% { transform: translate(-20px, -16px) scale(1.16); opacity: 0.96; }
+    }
+    @keyframes breathe3 {
+      0%, 100% { transform: translate(0px, 0px) scale(0.95); opacity: 0.56; }
+      50% { transform: translate(16px, -14px) scale(1.15); opacity: 0.90; }
+    }
+    @keyframes borderGlow {
+      0%, 100% { stroke-opacity: 0.78; }
+      50% { stroke-opacity: 1; }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes liveBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.30; }
+    }
+]]></style>
+  <rect x="2" y="2" width="382" height="82" rx="15" fill="url(#cardBase)" />
+  <g clip-path="url(#clip)" filter="url(#auroraBlur)">
+    <g transform="translate(70, 43)"><circle class="orb-1" r="85" fill="url(#orbViolet)" /></g>
+    <g transform="translate(330, 43)"><circle class="orb-2" r="78" fill="url(#orbViolet)" /></g>
+  </g>
+  <rect x="2" y="2" width="382" height="82" rx="15" fill="url(#dotGrid)" />
+  <rect x="2" y="2" width="382" height="82" rx="15" fill="none" stroke="#252c36" stroke-width="1.15" />
+  <line x1="24" y1="2.8" x2="116" y2="2.8" stroke="#7dd3fc" stroke-width="2.8" stroke-linecap="round" filter="url(#softGlow)" />
+  <g transform="translate(22, 19)">
+    <rect width="48" height="48" rx="12" fill="#151a22" fill-opacity="0.90" stroke="#7dd3fc" stroke-opacity="0.34" stroke-width="1.2" />
+    <path d="M 24 11 C 16.8 11 11 16.8 11 24 C 11 29.7 14.7 34.6 19.9 36.3 C 20.5 36.4 20.8 36 20.8 35.7 V 33.4 C 17.2 34.2 16.4 31.7 16.4 31.7 C 15.8 30.2 15 29.8 15 29.8 C 13.8 29 15.1 29 15.1 29 C 16.4 29.1 17.1 30.3 17.1 30.3 C 18.2 32.3 20.1 31.7 20.9 31.4 C 21 30.5 21.3 29.9 21.7 29.6 C 18.8 29.3 15.8 28.1 15.8 23.1 C 15.8 21.7 16.3 20.5 17.1 19.6 C 17 19.3 16.5 18 17.2 16.2 C 17.2 16.2 18.3 15.8 20.8 17.5 C 21.8 17.2 22.9 17.1 24 17.1 C 25.1 17.1 26.2 17.2 27.2 17.5 C 29.7 15.8 30.8 16.2 30.8 16.2 C 31.5 18 31 19.3 30.9 19.6 C 31.7 20.5 32.2 21.7 32.2 23.1 C 32.2 28.1 29.2 29.2 26.3 29.6 C 26.8 30 27.2 30.8 27.2 32 V 35.7 C 27.2 36 27.5 36.4 28.1 36.3 C 33.3 34.6 37 29.7 37 24 C 37 16.8 31.2 11 24 11 Z" fill="#e6edf3"/>
+  </g>
+  <text x="86" y="38" fill="#ffffff" font-size="19.5" font-weight="700" class="sans">GitHub<tspan fill="#7dd3fc" class="blink-cursor">_</tspan></text>
+  <text x="86" y="59" fill="#e6edf3" font-size="11.6" class="mono">github.com/Ashmitaman</text>
+  <text x="362" y="48" text-anchor="end" fill="#7dd3fc" font-size="16" font-weight="700" class="mono">↗</text>
+</svg>

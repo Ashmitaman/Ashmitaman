@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 222" width="368" height="222" role="img" aria-label="MetroCheck AI">
+  <defs>
+    
+    <linearGradient id="cardBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10141a" />
+      <stop offset="48%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#0a0d12" />
+    </linearGradient>
+    <linearGradient id="borderFlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4845f" />
+      <stop offset="35%" stop-color="#7dd3fc" />
+      <stop offset="68%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#f4845f" />
+    </linearGradient>
+    <linearGradient id="titleFlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="48%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f7a082" />
+    </linearGradient>
+    <linearGradient id="vortexA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7a082" />
+      <stop offset="50%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#7dd3fc" />
+    </linearGradient>
+    <linearGradient id="vortexB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="50%" stop-color="#f4845f" />
+      <stop offset="100%" stop-color="#f4845f" />
+    </linearGradient>
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbPink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4845f" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#f4845f" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.0" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <filter id="softGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="1.9" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+    <filter id="auroraBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" />
+    </filter>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#484f58" fill-opacity="0.14" />
+    </pattern>
+
+    <clipPath id="clip"><rect x="2" y="2" width="364" height="218" rx="16" /></clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono { font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: "Inter", "SF Pro Display", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .orb-1 { animation: breathe1 7.8s ease-in-out infinite; }
+    .orb-2 { animation: breathe2 9.0s ease-in-out infinite; }
+    .orb-3 { animation: breathe3 8.4s ease-in-out infinite; }
+    .border-pulse { animation: borderGlow 4.5s ease-in-out infinite; }
+    .blink-cursor { animation: cursorBlink 1s steps(1, end) infinite; }
+    .live-dot { animation: liveBlink 1.9s ease-in-out infinite; }
+    @keyframes breathe1 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.72; }
+      50% { transform: translate(22px, 18px) scale(1.18); opacity: 1; }
+    }
+    @keyframes breathe2 {
+      0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.68; }
+      50% { transform: translate(-20px, -16px) scale(1.16); opacity: 0.96; }
+    }
+    @keyframes breathe3 {
+      0%, 100% { transform: translate(0px, 0px) scale(0.95); opacity: 0.56; }
+      50% { transform: translate(16px, -14px) scale(1.15); opacity: 0.90; }
+    }
+    @keyframes borderGlow {
+      0%, 100% { stroke-opacity: 0.78; }
+      50% { stroke-opacity: 1; }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes liveBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.30; }
+    }
+]]></style>
+  <rect x="2" y="2" width="364" height="218" rx="16" fill="url(#cardBase)" />
+  <g clip-path="url(#clip)" filter="url(#auroraBlur)">
+    <g transform="translate(80, 48)"><circle class="orb-1" r="105" fill="url(#orbViolet)" /></g>
+    <g transform="translate(310, 185)"><circle class="orb-2" r="110" fill="url(#orbViolet)" /></g>
+  </g>
+  <rect x="2" y="2" width="364" height="218" rx="16" fill="url(#dotGrid)" />
+  <rect x="2" y="2" width="364" height="218" rx="16" fill="none" stroke="#252c36" stroke-width="1.15" />
+  <line x1="22" y1="2.8" x2="128" y2="2.8" stroke="#7dd3fc" stroke-width="3.0" stroke-linecap="round" filter="url(#softGlow)" />
+
+  <g transform="translate(22, 22)">
+    <rect width="42" height="42" rx="11" fill="#151a22" fill-opacity="0.88" stroke="#7dd3fc" stroke-opacity="0.34" stroke-width="1.2" />
+    <path d="M 21 10 V 31 M 15 31 H 27 M 11 15 H 31" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round"/><path d="M 11 15 L 7 24 H 15 Z M 31 15 L 27 24 H 35 Z" fill="none" stroke="#f4845f" stroke-width="1.0" stroke-linejoin="round"/>
+  </g>
+  <text x="76" y="40" fill="#7dd3fc" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">03 · VISION AI</text>
+  <text x="76" y="61" fill="#ffffff" font-size="20.5" font-weight="700" letter-spacing="-0.3" class="sans">MetroCheck AI</text>
+  <circle cx="342" cy="30" r="3.4" fill="#7dd3fc" class="live-dot" filter="url(#softGlow)" />
+
+  <text x="22" y="102" fill="#e6edf3" font-size="13.2" class="sans">Legal Metrology packaging &amp; MRP</text>
+  <text x="22" y="122" fill="#e6edf3" font-size="13.2" class="sans">compliance auditor + Chrome ext.</text>
+
+  <line x1="22" y1="158" x2="346" y2="158" stroke="#30363d" stroke-opacity="0.42" stroke-width="1" />
+  <text x="22" y="187" fill="#c9d1d9" font-size="11.6" font-weight="600" class="mono">Python · JS · UI/UX</text>
+  <text x="346" y="187" text-anchor="end" fill="#7dd3fc" font-size="12.2" font-weight="700" class="mono">open ↗</text>
+</svg>
