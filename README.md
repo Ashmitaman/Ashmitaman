@@ -1,14 +1,65 @@
- <div align="center">
-  <img src="./assets/neon-vortex-profile.svg" alt="Ashmit Aman — Blue Neon Vortex Profile" width="100%" />
+<div align="center">
+  <img src="./assets/bp-hero.svg" alt="heyy, ashmit here" width="100%" />
 </div>
 
-<br />
+<table width="100%" cellspacing="0" cellpadding="4">
+  <tr>
+    <td width="36%" rowspan="3" valign="top">
+      <img src="./assets/bp-techstack.svg" alt="Tech Stack" width="100%" />
+    </td>
+    <td width="64%" colspan="2" valign="top">
+      <img src="./assets/bp-proj-header.svg" alt="Projects" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <a href="https://github.com/Ashmitaman/ClaimReady-AI">
+        <img src="./assets/bp-proj-claimready.svg" alt="ClaimReady AI" width="100%" />
+      </a>
+    </td>
+    <td width="32%" valign="top">
+      <a href="https://github.com/Ashmitaman/Kisan-Mandi-AI">
+        <img src="./assets/bp-proj-kisanmandi.svg" alt="Kisan Mandi AI" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="32%" valign="top">
+      <a href="https://github.com/Ashmitaman/MetroCheck-AI">
+        <img src="./assets/bp-proj-metrocheck.svg" alt="MetroCheck AI" width="100%" />
+      </a>
+    </td>
+    <td width="32%" valign="top">
+      <img src="./assets/bp-proj-more.svg" alt="Many more to be added" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/ashmit-aman-87a0a0312/">
-    <img src="https://img.shields.io/badge/LinkedIn-06142a?style=for-the-badge&logo=linkedin&logoColor=00f0ff" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Ashmitaman">
-    <img src="https://img.shields.io/badge/GitHub-06142a?style=for-the-badge&logo=github&logoColor=00f0ff" alt="GitHub" />
-  </a>
-</div><img width="1200" height="740" alt="neon_vortex_profile" src="https://github.com/user-attachments/assets/d57964f7-2efc-4483-a400-e8d1831f86a6" />
+  <img src="./assets/bp-branches-top.svg" alt="Branches" width="100%" />
+</div>
+
+<!-- Replace mailto:YOUR_EMAIL@gmail.com with your real email address -->
+<table width="100%" cellspacing="0" cellpadding="4">
+  <tr>
+    <td width="33.3%" align="center">
+      <a href="https://www.linkedin.com/in/ashmit-aman-87a0a0312/">
+        <img src="./assets/bp-link-linkedin.svg" alt="LinkedIn" width="100%" />
+      </a>
+    </td>
+    <td width="33.3%" align="center">
+      <a href="mailto:YOUR_EMAIL@gmail.com">
+        <img src="./assets/bp-link-gmail.svg" alt="Gmail" width="100%" />
+      </a>
+    </td>
+    <td width="33.3%" align="center">
+      <a href="https://github.com/Ashmitaman">
+        <img src="./assets/bp-link-github.svg" alt="GitHub" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="./assets/bp-currently-building.svg" alt="Currently Building" width="100%" />
+</div>

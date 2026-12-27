@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 222" width="368" height="222" role="img" aria-label="Many more projects to be added">
+  <defs>
+  <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#00f0ff" />
+    <stop offset="50%" stop-color="#38bdf8" />
+    <stop offset="100%" stop-color="#6366f1" />
+  </linearGradient>
+  <linearGradient id="neonDiag" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#00ffff" />
+    <stop offset="50%" stop-color="#38bdf8" />
+    <stop offset="100%" stop-color="#6366f1" />
+  </linearGradient>
+  <linearGradient id="vortexB" x1="100%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#2563eb" />
+    <stop offset="50%" stop-color="#8b5cf6" />
+    <stop offset="100%" stop-color="#00f0ff" />
+  </linearGradient>
+  <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#091830" />
+    <stop offset="100%" stop-color="#040b18" />
+  </linearGradient>
+  <linearGradient id="cardEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.70" />
+    <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.28" />
+    <stop offset="100%" stop-color="#818cf8" stop-opacity="0.52" />
+  </linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="3.0" result="blur" />
+    <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+  </filter>
+  <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="1.8" result="blur" />
+    <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+  </filter>
+  <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="0.9" fill="#38bdf8" fill-opacity="0.11" />
+  </pattern>
+</defs>
+  <style><![CDATA[
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .pulse { animation: blink 2.6s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
+  ]]></style>
+  <rect x="2" y="2" width="364" height="218" rx="16" fill="#040d1e" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="7 6" />
+  <circle cx="184" cy="84" r="24" fill="#071a36" stroke="#00f0ff" stroke-opacity="0.48" stroke-width="1.4" class="pulse" />
+  <path d="M 184 74 V 94 M 174 84 H 194" stroke="#00f0ff" stroke-width="2.4" stroke-linecap="round" filter="url(#softGlow)" />
+  <text x="184" y="142" text-anchor="middle" fill="#e0f2fe" font-size="17" font-weight="700" class="sans">many more to be added</text>
+  <text x="184" y="166" text-anchor="middle" fill="#64748b" font-size="12" class="mono">NEXT BUILD LOADING...</text>
+</svg>
