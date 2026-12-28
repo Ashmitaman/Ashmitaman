@@ -12,7 +12,7 @@
     <td width="65%" valign="top">
       <img src="https://raw.githubusercontent.com/Ashmitaman/Ashmitaman/main/assets/bp-proj-header.svg?v=9" alt="Projects" width="100%" /><br />
       <a href="https://github.com/Ashmitaman/ClaimReady-AI"><img width="49%" src="https://raw.githubusercontent.com/Ashmitaman/Ashmitaman/main/assets/bp-proj-claimready.svg?v=9" alt="ClaimReady AI" /></a>
-      <a href="https://github.com/Ashmitaman/Kisan-Mandi-AI"><img width="49%" src="https://raw.githubusercontent.com/Ashmitaman/Ashmitaman/main/assets/bp-proj-kisanmandi.svg?v=9" alt="Kisan Mandi AI" /></a><br />
+      <a href="https://github.com/Ashmitaman/KisanMandi-AI"><img width="49%" src="https://raw.githubusercontent.com/Ashmitaman/Ashmitaman/main/assets/bp-proj-kisanmandi.svg?v=9" alt="Kisan Mandi AI" /></a><br />
       <a href="https://github.com/Ashmitaman/MetroCheck-AI"><img width="49%" src="https://raw.githubusercontent.com/Ashmitaman/Ashmitaman/main/assets/bp-proj-metrocheck.svg?v=9" alt="MetroCheck AI" /></a>
       <img width="49%" src="https://raw.githubusercontent.com/Ashmitaman/Ashmitaman/main/assets/bp-proj-more.svg?v=9" alt="Many more to be added" />
     </td>
